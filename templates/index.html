@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OCTRA BALANCE CHECKER</title>
+  <link rel="stylesheet" href="../static/style.css" />
+  <link rel="icon" href="../static/favicon.ico" type="image/x-icon" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Quantico:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+  <div class="container">
+    <header>
+      <p id="airdrop_simulator">OCTRA BALANCE CHECKER</p>
+      <hr>
+      </hr>
+    </header>
+
+
+
+    <form id="balanceForm">
+      <input type="text" id="address" name="address" placeholder="Enter address" required />
+      <button type="submit" id="submitbutton"><span>CHECK BALANCE</span></button>
+    </form>
+
+
+    <div id="result" class="result">
+      <p id="balance_text">YOUR OCT BALANCE</p>
+      <div id="allo" class="balance-box">
+        <div id="finalbalance" class="big-number">0.00</div>
+      </div>
+    </div>
+    <footer>
+      <p>
+        Made by
+        <a href="https://twitter.com/connor_kenway3" target="_blank" rel="noopener noreferrer">
+          @connor_kenway3
+        </a>
+      </p>
+    </footer>
+
+
+    <script src="/static/script.js"></script>
+</body>
+
+</html>
